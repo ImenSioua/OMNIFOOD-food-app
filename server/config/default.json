@@ -1,0 +1,6 @@
+{
+  "mongoURI": "mongodb://localhost:27017/omnifood",
+  "jwtSecret": "omnifood_secret_key_2024",
+  "port": 5000
+ 
+}
